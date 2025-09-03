@@ -1,0 +1,11 @@
+// this file is for trying the mixins and we can apply it for other parts of the code that you notice are being repeated a lot.
+
+// the mixins can be put in the components folder or more prefereably not in it but im not sure whether it is better to have its own folder
+
+@mixin twoColumns($column-gap, $row-gap) {
+  column-gap: $column-gap;
+  row-gap: $row-gap;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+// will be used in the _bio.scss

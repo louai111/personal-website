@@ -1,0 +1,13 @@
+
+/* Media */
+
+.media{
+    align-items: center;
+    justify-content: center;
+}
+
+.media__video {
+    max-width: 100%; /* Notice max-width, so that it increases & decreases with the parent.. used usually both with images and videos*/
+}
+
+/* End Media */

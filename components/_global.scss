@@ -1,0 +1,72 @@
+html {
+    scroll-behavior: smooth; /* to make the top nav move to the section smoothly */
+    scroll-padding-top: 11rem; /* to fix the issue of scrolling to a destination a little bit above the titles of the sections */
+}
+
+body
+/* , [type="submit"] */
+/* i dont see a big difference except the font-family being applied to the submit button */
+{
+    font-size: 1.6rem; /* 16px */
+    font-family: var(--font-family-raleway);
+    background-color: var(--color-background);
+    color: var(--color-text);
+}
+
+.video-loop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    min-width: 100%;
+    min-height: 100%;
+    opacity: 0.08; /* 0 to 1, 1 = 100%*/
+    z-index: -1;
+}
+
+.container {
+    display: grid;
+    row-gap: 11rem;
+    margin: 0 auto;
+    /* max-width: var(--container-width); */
+    max-width: calc(var(--container-width) + var(--gutter) * 2); 
+    /* مش عارف السبب الصراحة بس في منطق من وراه */
+    padding-inline: var(--gutter);
+}
+
+/* Global Styles */
+
+.section {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, auto); /* Notice auto, not 1fr, because we need them to take the size of the content -- this issue confused me before, because i was putting effort to make the columns match the size of the design but turns out its easy*/
+    align-items: start;
+}
+
+.section--with-bg {
+    padding: 11rem 0;
+}
+
+.section--with-bg::before {
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 100vw;
+    background-color: var(--color-grey);
+    justify-self: center;
+    z-index: -1;
+}
+
+.h2-heading { /* We moved it from the Skills part to here because its more of a Global Styling not Specific  to the Skills part. */
+    font-size: var(--font-size-65);
+    font-weight: var(--font-weight-bold);
+    grid-column: 1/-1; /* To Make the h2 take the full row */
+    margin-bottom: 8.7rem;
+}
+
+.h3-heading { /* same here but from the projects section */
+    font-size: var(--font-size-38);
+    font-weight: var(--font-bold);
+    margin-bottom: 2.5rem;
+}
+
+/* End Global Styles */

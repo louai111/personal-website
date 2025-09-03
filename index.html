@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Raleway:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/style.css">
+    <title>Louai Eleslamboly</title>
+</head>
+<body>
+        <video class="video-loop" autoplay loop>
+            <source src="video-loop.mp4" type="video/mp4" />
+        </video>
+    <div class="container">
+        
+        <header class="header">
+
+        <label class="burger-menu" for="menu">
+            <div class="burger-menu__bar"></div>
+            <div class="burger-menu__bar"></div>
+            <div class="burger-menu__bar"></div>
+        </label>
+        <input class="burger-menu__checkbox" type="checkbox" name="burger-menu" id="menu">
+
+            <nav class="navigation">
+                <ul class="navigation__list">
+                    <li><a href="#bio" class="navigation__link navigation__bio">Bio</a></li>
+                    <li><a href="#projects" class="navigation__link navigation__projects">Projects</a></li>
+                    <li><a href="#contact" class="navigation__link navigation__contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="toggle">
+                <h3 class="toggle__title">Switch Theme</h3>
+                <input type="checkbox" name="toggle checkbox" id="toggle" class="toggle__checkbox">
+                <label for="toggle" class="toggle__label"></label>
+            </div>
+        </header>
+
+        <section id="bio" class="bio section">
+            <div class="bio__data">
+                <h1 class="bio__heading">Hi There, I'm a Passionate Software Engineer</h1>
+                <p class="bio__objective">
+                    My name is <span class="bio__name">Louai Eleslamboly</span>, a senior
+                    Systems and Biomedical Engineering student at Cairo University
+                </p>
+                <a href="#contact" class="bio__links bio__say-hi-link">Say Hi</a>
+                <a href="Louai_CV.pdf" class="bio__links bio__find-out-link" target="_blank">Download CV <span class="bio__arrow">&darr;</span></a>
+            </div>
+
+            <div class="bio__pic-content">
+                <img class="bio__pic" src="images/craiyon_102419_image - Copy.png" alt="image of louai eleslamboly">
+            </div>
+        </section>
+
+        <section id="skills" class="skills section section--with-bg">
+            <h2 class="h2-heading">Skills</h2>
+
+            <ul class="skills__list">
+                <li class="skills__item">
+                    <h2 class="skills__title">HTML</h2>
+                    <span class="skills__years">3 years</span>
+                </li>
+                <li class="skills__item">
+                    <h2 class="skills__title">CSS</h2>
+                    <span class="skills__years">3 years</span>
+                </li>
+                <li class="skills__item">
+                    <h2 class="skills__title">Javascript</h2>
+                    <span class="skills__years">1 year</span>
+                </li>
+                <li class="skills__item">
+                    <h2 class="skills__title">Python</h2>
+                    <span class="skills__years">3 years</span>
+                </li>
+                <li class="skills__item">
+                    <h2 class="skills__title">PyQt</h2>
+                    <span class="skills__years">1 year</span>
+                </li>
+                <li class="skills__item">
+                    <h2 class="skills__title">Java</h2>
+                    <span class="skills__years">1 year</span>
+                </li>
+            </ul>
+        </section>
+
+        <section id="projects" class="projects section">
+            <h2 class="h2-heading">My Featured <br> Projects</h2>
+
+            <div class="projects__main">
+                <img class="projects__img" src="images/project-placeholder.jpg" alt="Quran Tab Extension">
+                <div class="projects__data">
+                    <h3 class="h3-heading">Lorem Ipsum <br> Ipsum</h3>
+                    <p class="project__description">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium aliquid, consequatur laborum vero doloremque porro, quod distinctio quasi repellendus minima tempore repudiandae delectus totam est natus sit cumque, maiores mollitia!
+                    </p>
+                    <a href="#" class="projects__links" target="_blank">Chrome Link</a>
+                    <span> - </span>
+                    <a href="#" class="projects__links" target="_blank">Edge Link</a>
+                </div>
+
+                <div class="projects__data">
+                    <h3 class="h3-heading">Lorem Ipsum <br> Ipsum</h3>
+                    <p class="project__description">
+                        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Expedita aliquid velit architecto voluptatem quis ipsam, adipisci earum vitae ullam perferendis at nostrum saepe modi necessitatibus dicta dolore dolorum distinctio repudiandae!
+                    </p>
+                    <a href="#" class="projects__links" target="_blank">Chrome Link</a>
+                    <span> - </span>
+                    <a href="#" class="projects__links" target="_blank">Edge Link</a>
+                </div>
+                <img class="projects__img" src="images/project-placeholder.jpg" alt="Quran Station Extension">
+
+            </div>
+        </section>
+        
+        <section id="contact" class="contact section">
+            <div>
+                <p class="contact__description">
+                    Feel free to reach out to me any time. I prefer to talk over email, especially since we may be a few time zones away.
+                </p>
+
+                <a class="contact__email" href="mailto:louai.khaled.abd@gmail.com">louai.khaled.abd@gmail.com</a>
+
+                <div class="contact__socials">
+                    <a href="#" class="contact__social">
+                        <img src="images/brand/github.svg" alt="icon of github">
+                    </a>
+                    <a href="#" class="contact__social">
+                        <img src="images/brand/LinkedIn.svg" alt="icon of linkedin">
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact__formContent">
+                <h2 class="h2-heading">Let's Work <br> Together</h2>
+
+                <form action="results.html">
+                    <div class="contact__inputs">
+                        <input 
+                        class="contact__input" 
+                        type="text" 
+                        placeholder="Full Name"
+                        name="fullName"
+                        required> 
+
+                        <input 
+                        class="contact__input" 
+                        type="tel" 
+                        placeholder="Phone No."
+                        pattern="[0-9]{3}-[0-9]{2}-[0-9]{3}"
+                        name="telephone"
+                        required>
+                    </div>
+                    <textarea
+                        class="contact__input contact__textarea" 
+                        name="description" 
+                        id="description" 
+                        rows="1" 
+                        placeholder="Your Message"
+                    ></textarea>
+
+                    <input 
+                    class="contact__button" 
+                    type="submit" 
+                    value="Send Message">
+                </form>
+            </div>
+        </section>
+
+        <footer class="footer">
+            &#xA9; 2025 by Louai Eleslamboly
+        </footer>
+
+    </div>
+</body>
+</html>

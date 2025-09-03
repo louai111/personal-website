@@ -1,0 +1,36 @@
+/* CSS Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    font: inherit;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 10px;
+}
+
+a {
+    color: inherit; /* Cuz it's blue by default */
+    display: inline-block; /* to give it margin & padding */
+}
+
+button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    border: 0;
+}
+
+ul, 
+ol {
+    list-style: none; /* To remove the default bullet points */
+}
+
+/* End CSS Reset */

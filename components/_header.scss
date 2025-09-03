@@ -1,0 +1,111 @@
+
+.header {
+    padding: 3rem 0;
+    /* position: relative; Important */
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    justify-content: center; /* Important - without it you'll see the line as if it didnt take the full width, that was becacuse it wasn't centered. */
+}
+
+.header::after {
+    content: ""; /* Must Write It */
+    position: absolute; /* Important */
+    background-color: var(--color-background);
+    width: 100vw; /* Important - Without it the line won't be able to take a width greater than that of the header. */
+    bottom: 0;
+
+    /* Either this line - by me */
+    /* height: 0.1rem; */
+
+    /* Or these lines */
+    height: 100%;
+    border-bottom: 0.1rem solid var(--color-input-border);
+    z-index: -1; /* Important - without it the links are unclickable because of the ::after */
+}
+
+.navigation { 
+    transition: var(--transition-timing); /* For the transition of the nav bar in the mobile phones when burger menu is pressed */
+}
+
+.navigation__list {
+    display: flex;
+    gap: 2rem;
+}
+
+.navigation__link:link,
+.navigation__link:visited {
+    text-decoration: none;
+    font-weight: var(--font-weight-medium);
+}
+
+.navigation__link:link:hover,
+.navigation__link:active {
+    text-decoration: underline;
+    /* color: var(--color-text); not sure of the need of this */
+}
+
+.container:has(#bio:target) .navigation__bio,
+.container:has(#skills:target) .navigation__skills,
+.container:has(#media:target) .navigation__media,
+.container:has(#projects:target) .navigation__projects,
+.container:has(#clients:target) .navigation__clients,
+.container:has(#contact:target) .navigation__contact { /* Very Nice.. the target, bio here, is the value written in your search bar after the # character.. very nice */
+    color: var(--color-blue);
+    text-decoration: underline;
+    font-weight: var(--font-weight-bold);
+}
+
+.burger-menu__checkbox {
+    display: none; /* cuz we only want it for the mobile version */
+}
+
+/* Toggle */
+.toggle {
+    display: flex;
+    gap: 1rem;
+    margin-left: auto; /* Important - Very Nice Idea to Make the toggle class elements at Far Right */
+}
+
+.toggle__title {
+    font-weight: var(--font-weight-medium);
+    font-size: var(--font-size-18);
+}
+
+.toggle__checkbox {
+    display: none; /* Important - we won't need the checkbox itself because we can't style it! */
+}
+
+.toggle__label {
+    display: block; /* Because probably it's inline and we want to give it a Width and Height (Remember this Concept inline elements dont get to be specified a width and heigh and ~marg..) - and I see commenting it does nothing */
+    position: relative;
+    background-color: var(--color-black);
+    border-radius: 1.5rem;
+    width: 4.5rem;
+    height: 2.2rem;
+    cursor: pointer;
+    padding: 0.3rem 0.4rem;
+    transition: 0.3s; /* Important */
+}
+
+.toggle__label::after {
+    content: "";
+    position: absolute;
+    width: 1.6rem;
+    height: 1.6rem;
+    border-radius: 50%;
+    display: block; /* Same reason as above display: block */
+    background-color: var(--color-white);
+    transition: 0.3s; /* Important */
+}
+
+.toggle__checkbox:checked + .toggle__label { /* Important */
+    background-color: var(--color-white);
+}
+
+.toggle__checkbox:checked + .toggle__label::after { /* Important */
+    transform: translateX(2.1rem);
+    background-color: var(--color-green);
+}
+/* End Toggle */
